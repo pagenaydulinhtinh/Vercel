@@ -66,11 +66,12 @@ const initialEntries: Entry[] = [
   },
   {
     id: 2,
-    name: "Moonlight Archive",
+    name: "Mạt Lộ Sinh Tồn: Tận Cùng Tuyến Lộ
+",
     category: "Phim",
-    tags: ["Viễn tưởng", "Trinh thám"],
-    status: "Để dành",
-    description: "Kho lưu trữ bí mật chỉ mở ra khi mặt trăng lên cao.",
+    tags: ["Mạt thế", "Sinh tồn", "NO CP"],
+    status: "Đang theo dõi",
+    description: "https://www.facebook.com/watch/?ref=saved&v=1093728880361887",
     icon: "☾",
     color: "pink",
   },
